@@ -33,6 +33,8 @@ from stirling.contracts import HealthResponse
 from stirling.documents import DocumentService, EmbeddingService
 from stirling.services import setup_posthog_tracking
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
